@@ -1,0 +1,2 @@
+# PrediksiRisikoCuranmorBerdasarkanLokasiKampus
+repository buat memenuhi project akhir matakuliah Kecerdasan Buatan
